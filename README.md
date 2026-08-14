@@ -2,7 +2,7 @@
 
 ### AI & Data Analyst | Turning Data into Clear Insights & Meaningful Stories
 
-I work at the intersection of **Data Analytics, Artificial Intelligence, and Visual Storytelling** — building practical solutions that transform complex data into insights people can understand and act on.
+I work at the intersection of **Data Analytics, Artificial Intelligence, and Visual Storytelling**; building practical solutions that transform complex data into insights people can understand and act on.
 
 I enjoy working on problems where **analysis meets creativity**: from exploring and visualizing data to building AI-powered applications and turning findings into clear, engaging stories.
 
@@ -36,25 +36,16 @@ I enjoy working on problems where **analysis meets creativity**: from exploring 
 
 ## Featured Projects
 
-### 📊 E-commerce Intelligence Dashboard
-**Business Analytics • Data Visualization • Power BI**
+### 🤖 Nexara AI: Intelligent Resume Tailoring & Job-Matching System
+**Generative AI • Python • LangaGrapg • Streamlit**
 
-An end-to-end analytics project transforming raw e-commerce transactions into an interactive business intelligence dashboard, with insights into revenue, profitability, customers, products, regions, and sales channels.
+A multi agentic AI assistant automating job scraping, semantic job matching, skill-gap detection, and resume generation.
 
-**Focus:** Data Cleaning · EDA · Business Insights · Power BI · Data Storytelling
-
----
-
-### 🤖 AI Data Analyst
-**Generative AI • Python • Data Analytics • Streamlit**
-
-An AI-powered analytical assistant that allows users to upload datasets, explore their data, ask natural-language questions, and generate data-driven insights and visualizations.
-
-**Focus:** GenAI · Pandas · LLMs · Data Analysis · Interactive Analytics
+**Focus:** GenAI · LLMs · Prompt Design · FAISS
 
 ---
 
-### 💰 FinWise — AI Financial Advisor
+### 💰 FinWise: AI Financial Advisor
 **Generative AI • Financial Analytics • Streamlit**
 
 An AI-powered financial analysis application designed to help users understand their financial data through interactive visualizations and conversational AI.
@@ -87,6 +78,15 @@ A real-time news sentiment analysis application that collects news articles and 
 A machine learning project focused on detecting potentially fraudulent financial transactions using advanced predictive modeling techniques.
 
 **Focus:** Machine Learning · Graph Analytics · Fraud Detection · Python
+
+---
+
+### 📊 E-commerce Intelligence Dashboard
+**Business Analytics • Data Visualization • Power BI**
+
+An end-to-end analytics project transforming raw e-commerce transactions into an interactive business intelligence dashboard, with insights into revenue, profitability, customers, products, regions, and sales channels.
+
+**Focus:** Data Cleaning · EDA · Business Insights · Power BI · Data Storytelling
 
 ---
 
