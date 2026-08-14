@@ -35,7 +35,7 @@ I work at the intersection of **Data Analytics, Artificial Intelligence, and Vis
 ## Featured Projects
 
 ### 🤖 Nexara AI: Intelligent Resume Tailoring & Job-Matching System
-**Generative AI • Python • LangaGrapg • Streamlit**
+**Generative AI • Python • LangaGraph • Streamlit**
 
 A multi agentic AI assistant automating job scraping, semantic job matching, skill-gap detection, and resume generation.
 
