@@ -4,8 +4,6 @@
 
 I work at the intersection of **Data Analytics, Artificial Intelligence, and Visual Storytelling**; building practical solutions that transform complex data into insights people can understand and act on.
 
-I enjoy working on problems where **analysis meets creativity**: from exploring and visualizing data to building AI-powered applications and turning findings into clear, engaging stories.
-
 ---
 
 ## What I Do
